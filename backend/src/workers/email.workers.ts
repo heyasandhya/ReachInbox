@@ -89,6 +89,7 @@ export const emailWorker = new Worker<EmailJobData>(
 				subject: email.subject,
 				body: email.body,
 				status: "SENT",
+				scheduledAt: email.scheduledAt,
 				sentAt: new Date(),
 			});
 

@@ -12,7 +12,7 @@ async function startServer() {
     await reconcileJobs();
 
     // Start worker after reconciliation
-    await import("./workers/email.workers");
+    await import("./workers/email.workers.js");
 
     app.listen(PORT, () => {
       console.log(`Server running on http://localhost:${PORT}`);
